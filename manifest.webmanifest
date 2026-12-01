@@ -1,24 +1,14 @@
 {
   "name": "Pontos & Quadrados",
   "short_name": "Pontos & Quadrados",
-  "description": "Jogue Pontos & Quadrados online com outra pessoa.",
+  "description": "Jogo clássico para duas pessoas no mesmo aparelho.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f7f2",
+  "background_color": "#f5f2eb",
   "theme_color": "#182522",
   "icons": [
-    {
-      "src": "./icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
